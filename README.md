@@ -72,4 +72,10 @@ python scripts/render.py examples/02-architecture.html --out output
 
 ## 示例效果
 
-[架构示例 HTML](examples/02-architecture.html)，使用上述渲染命令生成 PNG。
+![架构图解教学示例](examples/02-architecture-preview.svg)
+
+虚构教学案例，非实测数据。预览为现有架构示例的独立 SVG 排版版本；[原始 HTML](examples/02-architecture.html) 可使用上述命令渲染。
+
+## 上架简介
+
+[WorkBuddy / skillhub.cn 简洁图文介绍（Markdown）](marketplace/README.md)。
