@@ -1,6 +1,22 @@
-# WeChat Editorial Cards
+# Visual Exposition
 
-面向微信公众号的叙事驱动型贴图 Skill。适合工程复盘、技术解释、研究笔记与知识型文章。
+**Learning by Creating.**
+
+*The craft of making complex ideas clear.*
+
+A methodology-driven Agent Skill for narrative design, content-to-diagram transformation, and Tufte-inspired information design.
+
+Visual Exposition（视觉阐释）是一套将复杂思想转化为清晰视觉表达的创作方法与 Agent Skill，适合工程复盘、技术解释、研究笔记与知识型文章。它既服务于作品生产，也服务于创作者的方法论学习。
+
+当前主要交付形态为微信公众号 3:4 多页贴图及技术图解；叙事与图形化方法不依赖特定发布平台，但其他输出形态尚未建立完整生产与验证流程。
+
+## 核心方法
+
+- **Narrative Design**：选择叙事结构，组织证据与读者认知路径。
+- **Content-to-Diagram**：从内容语义出发，经视觉映射选择合适的图形或文字表达。
+- **Tufte-inspired Information Design**：以证据、比较、分层和直接标注为中心，采用清晰的出版物式排版。
+
+Tufte 是信息设计的重要思想来源，而非整个方法体系的唯一来源；本项目为独立整合，并非官方 Tufte 项目。
 
 **先提出叙事候选并与用户确认、再拆页、再选表达方式、评审图形、最后用 Tufte 信息设计排版。** 不绑定 Mermaid/UML、不强制每页画图、不采用手绘风格。
 
@@ -8,7 +24,9 @@
 
 将本目录作为一个 Agent Skill 放入所用客户端支持的 Skills 目录，或让支持读取本地文件的 Agent 先读取 `SKILL.md`。安装位置因客户端而异。可使用以下提示：
 
-> 使用 wechat-editorial-cards Skill，将这篇文章转为 3:4 微信公众号贴图。先通过必要的提问比较叙事候选，与我确认主线后，再确认六页左右的拆解；逐页展示候选技术图形，确认后使用 Tufte 边栏风格进行确定性制图。不要手绘，不虚构数据。
+> 使用 visual-exposition Skill，将这篇文章转为 3:4 微信公众号贴图。先通过必要的提问比较叙事候选，与我确认主线后，再确认六页左右的拆解；逐页展示候选技术图形，确认后采用 Tufte-inspired 信息设计及按需边栏进行确定性制图，同时讲解叙事与图形方法，交付方法论笔记。不要手绘，不虚构数据。
+
+从旧版迁移：本项目原名 `wechat-editorial-cards`，现统一使用 `visual-exposition`。已安装的用户请将本地 Skill 目录及调用名称同步更新为 `visual-exposition`，或按客户端支持的方式重新安装，避免保留两份重复 Skill。
 
 原文是素材，贴图叙事可以重组。每次反馈均评估是否需要更新可复用的 Skill 规则；区分单篇修改与长期规则。
 
